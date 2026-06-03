@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Jagan Portfolio</title>
+
+    <meta name="description"
+        content="Accessible and responsive portfolio website">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
+
+    <!-- Header -->
+    <header>
+
+        <h1>Jagan Portfolio</h1>
+
+        <!-- Navigation -->
+        <nav aria-label="Main Navigation">
+
+            <ul>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">Projects</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle"
+            aria-label="Toggle Dark Mode">
+
+            Toggle Theme
+
+        </button>
+
+    </header>
+
+    <!-- Main -->
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <h2>
+                Welcome to My Portfolio
+            </h2>
+
+            <p>
+                Responsive, semantic and accessible
+                portfolio website.
+            </p>
+
+        </section>
+
+        <!-- Skills -->
+        <section>
+
+            <h2>Skills</h2>
+
+            <div class="projects-grid">
+
+                <article class="card">
+
+                    <h3>HTML5</h3>
+
+                    <p>
+                        Semantic and SEO-friendly structure.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>CSS3</h3>
+
+                    <p>
+                        Responsive layouts using Grid and Flexbox.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Accessibility</h3>
+
+                    <p>
+                        WCAG and ARIA best practices.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Jagan Portfolio
+        </p>
+
+    </footer>
+
+    <!-- Dark Mode Script -->
+    <script>
+
+        const toggleButton =
+            document.getElementById("theme-toggle");
+
+        toggleButton.addEventListener("click", () => {
+
+            const currentTheme =
+                document.body.getAttribute("data-theme");
+
+            if (currentTheme === "dark") {
+
+                document.body.removeAttribute("data-theme");
+
+            } else {
+
+                document.body.setAttribute("data-theme", "dark");
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
